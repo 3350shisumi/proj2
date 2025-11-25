@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MyGitProject\\project_files\\proj2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|c:\\mygitproject\\project_files\\proj2\\proj2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|solutionrelative:proj2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|C:\\MyGitProject\\project_files\\proj2\\proj2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|solutionrelative:proj2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|C:\\MyGitProject\\project_files\\proj2\\proj2\\users.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|solutionrelative:proj2\\users.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|C:\\MyGitProject\\project_files\\proj2\\proj2\\employeeaddedit.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|solutionrelative:proj2\\employeeaddedit.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|C:\\MyGitProject\\project_files\\proj2\\proj2\\users.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|solutionrelative:proj2\\users.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|C:\\MyGitProject\\project_files\\proj2\\proj2\\employeeaddedit.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|solutionrelative:proj2\\employeeaddedit.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|C:\\MyGitProject\\project_files\\proj2\\proj2\\reg.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|solutionrelative:proj2\\reg.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|C:\\MyGitProject\\project_files\\proj2\\proj2\\reg.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|solutionrelative:proj2\\reg.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|C:\\MyGitProject\\project_files\\proj2\\proj2\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|solutionrelative:proj2\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|C:\\MyGitProject\\project_files\\proj2\\proj2\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{A56199CE-F4C1-4CDF-A5A5-3777B0949045}|proj2\\proj2.csproj|solutionrelative:proj2\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DB.cs",
+              "DocumentMoniker": "C:\\MyGitProject\\project_files\\proj2\\proj2\\DB.cs",
+              "RelativeDocumentMoniker": "proj2\\DB.cs",
+              "ToolTip": "C:\\MyGitProject\\project_files\\proj2\\proj2\\DB.cs",
+              "RelativeToolTip": "proj2\\DB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:01:23.104Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Reg.xaml",
+              "DocumentMoniker": "C:\\MyGitProject\\project_files\\proj2\\proj2\\Reg.xaml",
+              "RelativeDocumentMoniker": "proj2\\Reg.xaml",
+              "ToolTip": "C:\\MyGitProject\\project_files\\proj2\\proj2\\Reg.xaml",
+              "RelativeToolTip": "proj2\\Reg.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T13:01:11.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\MyGitProject\\project_files\\proj2\\proj2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "proj2\\MainWindow.xaml",
+              "ToolTip": "C:\\MyGitProject\\project_files\\proj2\\proj2\\MainWindow.xaml",
+              "RelativeToolTip": "proj2\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T13:00:53.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\MyGitProject\\project_files\\proj2\\proj2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "proj2\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\MyGitProject\\project_files\\proj2\\proj2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "proj2\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:00:53.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeAddEdit.xaml.cs",
+              "DocumentMoniker": "C:\\MyGitProject\\project_files\\proj2\\proj2\\EmployeeAddEdit.xaml.cs",
+              "RelativeDocumentMoniker": "proj2\\EmployeeAddEdit.xaml.cs",
+              "ToolTip": "C:\\MyGitProject\\project_files\\proj2\\proj2\\EmployeeAddEdit.xaml.cs",
+              "RelativeToolTip": "proj2\\EmployeeAddEdit.xaml.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAwJUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:36:34.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeAddEdit.xaml",
+              "DocumentMoniker": "C:\\MyGitProject\\project_files\\proj2\\proj2\\EmployeeAddEdit.xaml",
+              "RelativeDocumentMoniker": "proj2\\EmployeeAddEdit.xaml",
+              "ToolTip": "C:\\MyGitProject\\project_files\\proj2\\proj2\\EmployeeAddEdit.xaml",
+              "RelativeToolTip": "proj2\\EmployeeAddEdit.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T13:36:19.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "users.xaml",
+              "DocumentMoniker": "C:\\MyGitProject\\project_files\\proj2\\proj2\\users.xaml",
+              "RelativeDocumentMoniker": "proj2\\users.xaml",
+              "ToolTip": "C:\\MyGitProject\\project_files\\proj2\\proj2\\users.xaml",
+              "RelativeToolTip": "proj2\\users.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T13:22:42.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "users.xaml.cs",
+              "DocumentMoniker": "C:\\MyGitProject\\project_files\\proj2\\proj2\\users.xaml.cs",
+              "RelativeDocumentMoniker": "proj2\\users.xaml.cs",
+              "ToolTip": "C:\\MyGitProject\\project_files\\proj2\\proj2\\users.xaml.cs",
+              "RelativeToolTip": "proj2\\users.xaml.cs",
+              "ViewState": "AgIAAEEBAAAAAAAAAAAAwF8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:34:16.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Reg.xaml.cs",
+              "DocumentMoniker": "C:\\MyGitProject\\project_files\\proj2\\proj2\\Reg.xaml.cs",
+              "RelativeDocumentMoniker": "proj2\\Reg.xaml.cs",
+              "ToolTip": "C:\\MyGitProject\\project_files\\proj2\\proj2\\Reg.xaml.cs",
+              "RelativeToolTip": "proj2\\Reg.xaml.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAwHUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:02:31.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\MyGitProject\\project_files\\proj2\\proj2\\Model1.edmx",
+              "RelativeDocumentMoniker": "proj2\\Model1.edmx",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\proj2\\proj2\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "..\\..\\..\\Users\\Administrator\\Documents\\proj2\\proj2\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-25T13:03:25.855Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
